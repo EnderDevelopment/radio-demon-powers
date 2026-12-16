@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="MIT"
+
+[[mods]]
+modId="demonicstaff"
+version="1.0.0"
+displayName="Demonic Radio Staff"
+authors="EnderDevelopment"
+description='''Adds the Radio Microphone Staff and nine demonic abilities.'''
+
+[[dependencies.demonicstaff]]
+modId="forge"
+type="required"
+versionRange="[61.2.5,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.demonicstaff]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"
